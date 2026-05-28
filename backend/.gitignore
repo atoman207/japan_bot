@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.local
+*.log
+.DS_Store
+
+# Defensive: should never get generated now, but if anyone re-adds debug
+# screenshot logic, keep them out of git.
+bid-error-*.png
+cw-me-debug.png
+cw-debug-*.png
+cw-debug-*.html
+.cw-session.json
